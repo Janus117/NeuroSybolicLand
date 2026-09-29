@@ -1,0 +1,22 @@
+airsim_bridge/
+log/
+install/
+build/
+px4_msgs/
+landing_site_identification/config/fine_tuned_model/
+.vscode/
+__pycache__
+Facades/
+/autoland_simulation/Facades.zip
+
+# Local machine files and generated output
+.DS_Store
+.idea/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+landing_site_identification/landing_site_identification/drone_analysis.csv
+/marker_detection/marker_detection/tphyolo/runs/
+/marker_detection/marker_detection/tphyolo/wandb/

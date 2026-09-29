@@ -1,0 +1,8 @@
+middleware: 'mavros'
+odom_topic: '/mavros/local_position/odom'
+pointcloud_topic: '/camera/downward/depth/color/points'
+
+fcu_port: "/dev/ttyTHS1"
+fcu_baud: 460800
+
+

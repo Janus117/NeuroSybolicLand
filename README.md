@@ -4,11 +4,9 @@ Official repository for **NeuroSymLand: Neuro-Symbolic Landing-Site Assessment f
 
 NeuroSymLand is a neuro-symbolic landing-site assessment framework for markerless UAV autonomy. The system combines lightweight visual perception with an explicit probabilistic semantic scene graph and deterministic symbolic reasoning, allowing candidate landing regions to be evaluated with interpretable safety constraints rather than an end-to-end black-box landing score.
 
-## Code Release Status
+## Source Code
 
-Source code will be released once clearance is obtained from our drone company partner. We have already requested this clearance.
-
-Until the release is approved, this repository serves as the public project page for the paper.
+The ROS 2 implementation is available in [`autoland_ros2/`](autoland_ros2/). See its [installation and usage instructions](autoland_ros2/README.md) for the software dependencies, simulator setup, and launch commands.
 
 ## Project Assets
 
@@ -24,5 +22,4 @@ Safe landing-site assessment in unstructured environments requires reasoning abo
 3. **Symbolic mission-level reasoning**: a validated Scallop rule set evaluates candidate landing regions using explicit constraints for hazards, obstacle clearance, terrain suitability, and mission context.
 
 The deployed runtime does **not** query an LLM. LLMs are used only offline as rule-authoring assistants, where draft symbolic rules are inspected, tested, and refined through human-in-the-loop validation before deployment.
-
 

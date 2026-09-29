@@ -1,0 +1,14 @@
+input_image_topic: "/airsim_node/Copter/downward_custom/Scene"
+output_image_topic: "/skyy_autoland/marker_detection/debug"
+detection_topic: "/skyy_autoland/marker_detection/result"
+engine_file_path: "config/tphyolo.pt"
+camera_frame_id: "downward_custom_optical"
+world_frame_id: "map"
+detector: "tphyolo"
+marker_pose_topic: "/skyy_autoland/marker_detection/pose"
+marker_size: 1.5
+detection_threshold: 0.8
+camera_matrix: [[320, 0.0, 320.0], [0.0, 320, 240.0], [0.0, 0.0, 1.0]]
+dist_coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+

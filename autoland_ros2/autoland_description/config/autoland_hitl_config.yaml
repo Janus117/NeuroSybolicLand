@@ -1,0 +1,9 @@
+middleware: 'mavros'
+odom_topic: "/mavros/local_position/odom"
+pointcloud_topic: "/camera/downward/depth/color/points"
+
+fcu_ip: "10.6.38.153"
+fcu_port: 14580 # 14540
+
+gcs_ip: "10.6.38.153" # sim pc
+gcs_port: 14550

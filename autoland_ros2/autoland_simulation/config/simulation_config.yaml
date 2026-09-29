@@ -1,0 +1,21 @@
+# AirSim Configuration
+airsim:
+  # executable_path: '/media/yao/17c1bbfa-4cdf-4d43-967a-a3e86f29a8e71/AirSimEnvs/all_packaged_airsim_envs/Barnyard/AirSimEnv.sh'
+  # executable_path: '/media/yao/17c1bbfa-4cdf-4d43-967a-a3e86f29a8e71/AirSimEnvs/all_packaged_airsim_envs/AbandonCity_Exterior/AirSimEnv.sh' 
+  # executable_path: "/media/yao/17c1bbfa-4cdf-4d43-967a-a3e86f29a8e71/AirSimEnvs/all_packaged_airsim_envs/NYC1950/AirSimEnv.sh"
+  executable_path: "/home/research/Documents/airsim_envs/Facades/AirSimEnv.sh"
+  additional_args: "-Windowed -settings=PACKAGE_PATH/config/settings.json"
+  working_directory: "/home/research/Documents/airsim_envs/Facades"
+# PX4 Configuration
+px4:
+  executable_path: "make px4_sitl_default none_iris"
+  working_directory: "/home/research/Documents/PX4-Autopilot"
+  additional_args: ""
+  environment:
+    PX4_SIM_MODEL: "none_iris"
+    PX4_ESTIMATOR: "ekf2"
+
+# QGroundControl Configuration
+qgc:
+  executable_path: "/home/research/Documents/qgc/QGroundControl.AppImage"
+  additional_args: "--appimage-extract-and-run"

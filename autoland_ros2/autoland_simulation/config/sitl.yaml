@@ -1,0 +1,4 @@
+depth_image_topic: /airsim_node/Copter/forward_custom/DepthPlanar
+camera_info_topic: /airsim_node/Copter/forward_custom/DepthPlanar/camera_info
+point_cloud_topic: /autoland/perception/point_cloud
+frame_id: forward_custom_optical

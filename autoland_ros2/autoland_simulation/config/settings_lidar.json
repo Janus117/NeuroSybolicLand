@@ -1,0 +1,117 @@
+{
+    "SettingsVersion": 1.2,
+    "SimMode": "Multirotor",
+    "ClockType": "SteppableClock",
+    "ClockSpeed": 0.5,
+    "Vehicles": {
+      "Copter": {
+        "VehicleType": "PX4Multirotor",
+        "UseSerial": false,
+        "LockStep": true,
+        "UseTcp": true,
+        "TcpPort": 4560,
+        "ControlPortLocal": 14541,
+        "ControlPortRemote": 14580,
+        "Sensors": {
+          "Barometer": {
+            "SensorType": 1,
+            "Enabled": true,
+            "PressureFactorSigma": 0.0001825
+          },
+          "Imu": {
+            "SensorType": 2,
+            "Enabled": true
+          },
+          "lidar": {
+            "SensorType": 6,
+            "Enabled": true,
+            "NumberOfChannels": 4,
+            "PointsPerSecond": 50000,
+            "DrawDebugPoints": true,
+            "RotationsPerSecond": 10,
+            "VerticalFOVUpper": 30,
+            "VerticalFOVLower": 0,
+            "HorizontalFOVStart": 0,
+            "HorizontalFOVEnd": 359,
+            "DataFrame": "VehicleInertialFrame",
+            "ExternalController": true
+          }
+        },
+        "Parameters": {
+          "NAV_RCL_ACT": 0,
+          "NAV_DLL_ACT": 0,
+          "COM_OBL_ACT": 1,
+          "LPE_LAT": 47.641468,
+          "LPE_LON": -122.140165
+        },
+        "Cameras": {
+          "leftcamera_1": {
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 640,
+                "Height": 480,
+                "FOV_Degrees": 90,
+                "TargetGamma": 1.5
+              },
+              {
+                "PublishToRos": 1,
+                "ImageType": 4,
+                "Width": 640,
+                "Height": 480,
+                "FOV_Degrees": 90,
+                "TargetGamma": 1.5
+              }
+            ],
+            "X": 0.35, "Y": -0.05, "Z": -0.1,
+            "Pitch": -20, "Roll": 0, "Yaw": 0
+          },
+          "rightcamera_1": {
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 640,
+                "Height": 480,
+                "FOV_Degrees": 90,
+                "TargetGamma": 1.5
+              }
+            ],
+            "X": 0.35, "Y": 0.05, "Z": -0.1,
+            "Pitch": -20, "Roll": 0, "Yaw": 0
+          },
+          "downward_custom": {
+            "CaptureSettings": [
+              {
+                "PublishToRos": 1,
+                "ImageType": 0,
+                "Width": 640,
+                "Height": 480,
+                "FOV_Degrees": 90,
+                "DepthOfFieldFstop": 2.8,
+                "DepthOfFieldFocalDistance": 200.0,
+                "DepthOfFieldFocalRegion": 200.0,
+                "TargetGamma": 1.5
+              },
+            {
+          "ImageType": 1,
+          "Width": 640,
+          "Height": 480,
+          "FOV_Degrees": 90          
+            }
+            ],
+            "X": 0,
+            "Y": 0,
+            "Z": 0,
+            "Pitch": -90,
+            "Roll": 0,
+            "Yaw": 0
+          }
+        }
+      }
+    },
+    "SubWindows": [
+        {"WindowID": 0, "ImageType": 0, "CameraName": "downward_custom", "Visible": true},
+        {"WindowID": 1, "ImageType": 1, "CameraName": "downward_custom", "Visible": true}
+    
+      ]
+  }

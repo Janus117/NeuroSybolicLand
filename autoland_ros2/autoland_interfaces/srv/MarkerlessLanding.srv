@@ -1,0 +1,12 @@
+# Request
+bool process_current_image
+bool log_only #If true only process and log the image and return false
+string logic_type # 'optical_flow' | 'neurosym' | 'scallop'
+---
+# Response
+bool success
+string message
+geometry_msgs/Pose landing_pose
+bool landing_site_found
+float64 confidence_score
+float64 time_used

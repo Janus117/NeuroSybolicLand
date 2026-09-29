@@ -1,0 +1,77 @@
+{
+    "tp_marker": {
+        "id": 0,
+        "material": null,
+        "position": {
+            "x_val": 0,
+            "y_val": 10,
+            "z_val": 0.2299218773841858
+        },
+        "orientation": {
+            "x_val": 0.0,
+            "y_val": 0.0,
+            "z_val": 0.0,
+            "w_val": 1.0
+        }
+    },
+    "drone_start_pose": {
+        "position": {
+            "x_val": 0,
+            "y_val": 0,
+            "z_val": -0.3052343726158142
+        },
+        "orientation": {
+            "x_val": 0.0,
+            "y_val": 0.0,
+            "z_val": 0.0,
+            "w_val": 1.0
+        }
+    },
+    "gps_pose": {
+        "position": {
+            "x_val": 23.009350204467772,
+            "y_val": 192.1140625,
+            "z_val": -9.770078122615814
+        },
+        "orientation": {
+            "x_val": 0.0,
+            "y_val": 0.0,
+            "z_val": 0.4120173072044162,
+            "w_val": 0.9111760195286209
+        }
+    },
+    "radius": 5,
+    "weather": {
+        "rain": 0.485,
+        "road_wetness": 0.46,
+        "snow": 0.0,
+        "road_snow": 0.0,
+        "maple_leaf": 0.0,
+        "road_leaf": 0.0,
+        "dust": 0.0,
+        "fog": 0.0,
+        "wind": 0.0
+    },
+    "time": {
+        "hour": 0,
+        "minute": 0
+    },
+    "fp_markers": [
+        {
+            "id": 1,
+            "material": null,
+            "position": {
+                "x_val": 23.009350204467772,
+                "y_val": 192.1140625,
+                "z_val": 0.2299218773841858
+            },
+            "orientation": {
+                "x_val": 0.0,
+                "y_val": 0.0,
+                "z_val": 0.0,
+                "w_val": 1.0
+            }
+        }
+    ],
+    "actors": []
+}
