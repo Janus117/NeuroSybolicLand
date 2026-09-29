@@ -11,12 +11,6 @@ bundled third-party license files are retained. Git history, local editor files,
 runtime logs, and archived TPH-YOLO training outputs are not included; the model
 files supplied under the package configuration directories are included.
 
-The original `vision_opencv` submodule was absent from the supplied directory and
-is not included in this snapshot. `autoland_simulation/Facades.zip` was only a Git
-LFS pointer; its 397 MB archive was not available locally and is also omitted.
-An AirSim environment must be obtained separately before running the simulator.
-The ROS 2 build, simulator, and hardware
-workflows have not been validated as part of this import.
 
 this system is an adaption of the original autoland system for ROS2
 it attemps to simplify the system by merging the many repositories into a smaller number to improve 
